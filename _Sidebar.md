@@ -1,5 +1,11 @@
 ![Logo](http://forum.armbian.com/public/style_images/master/logo_facebook.png)
 
+About
+
+* [Support](http://forum.armbian.com)
+* [Contact](http://www.armbian.com/contact/)
+* [[Changelog]]
+
 **Essentials**
 
 * [[Home]]
@@ -19,3 +25,5 @@
 	* [[Set wireless AP|advanced-features#how-to-set-wireless-access-point]]	 
 
 **Developers**
+
+**Download**
