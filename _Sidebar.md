@@ -25,8 +25,7 @@
 **Developers**
 
 * [[Contribute]]
-* [[Getting started]]
-	* [[What do I need?|build-preparation]]
+* [[What do I need?|build-preparation]]
 
 **Download**
 
