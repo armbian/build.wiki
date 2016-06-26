@@ -18,6 +18,10 @@
 	* [[Run Docker|advanced-features#how-to-run-docker]]
 	* [[Set wireless AP|advanced-features#how-to-set-wireless-access-point]]	 
 
+**Board special**
+
+* [[Allwinner H3|h3]]
+
 **Developers**
 
 **Download**
