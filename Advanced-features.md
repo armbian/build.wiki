@@ -66,7 +66,7 @@ Go to /mnt/boot and link (or copy) **vmlinuz-4.x.x-sunxi** kernel file to **zIma
 
 Unmount SD card, move it to the board and power on.
 
-# How to build a wireless driver ?
+# How to build a wireless driver?
 
 Recreate kernel headers scripts (optional)
 	
