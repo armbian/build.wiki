@@ -2,6 +2,7 @@
 
 **Project Information**
 
-**[[Getting started]]**
+* [[Getting started]] *
+	* [[How to login|getting-started#how-to-login]]
 
 **Developers**
