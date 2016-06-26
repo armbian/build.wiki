@@ -22,3 +22,11 @@ Run the script
 	./compile.sh
 
 ![](http://www.armbian.com/wp-content/uploads/2016/01/21.png)
+
+### Supplying options via command line parameters
+Instead of editing compile.sh to set options, you can set them by supplying command line parameters to compile.sh
+Example:
+
+    ./compile.sh BRANCH=next BOARD=cubietruck KERNEL_ONLY=yes PROGRESS_DISPLAY=plain RELEASE=jessie
+
+Note: Option `BUILD_ALL` cannot be set to "yes" via command line parameter.

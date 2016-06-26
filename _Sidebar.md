@@ -26,6 +26,7 @@
 
 * [[Contribute]]
 * [[What do I need?|build-preparation]]
+* [[Build options|build-options]]
 
 **Download**
 
