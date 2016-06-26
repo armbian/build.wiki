@@ -1,15 +1,9 @@
 ![Logo](http://forum.armbian.com/public/style_images/master/logo_facebook.png)
 
-About
-
-* [Support](http://forum.armbian.com)
-* [Contact](http://www.armbian.com/contact/)
-* [[Changelog]]
-
 **Essentials**
 
 * [[Home]]
-* [[Release history]]
+* [[Changelog]]
 * [[Getting started]]
 	* [[What to download?|getting-started#what-to-download]]
 	* [[Making SD card|getting-started#how-to-prepare-sd-card]] 
@@ -27,3 +21,10 @@ About
 **Developers**
 
 **Download**
+
+* [SD images](http://www.armbian.com/download/)
+
+**About**
+
+* [Support](http://forum.armbian.com)
+* [Contact](http://www.armbian.com/contact/)
