@@ -24,6 +24,10 @@
 
 **Developers**
 
+* [[Contribute]]
+* [[Getting started]]
+	* [[What do I need?|build-preparation]]
+
 **Download**
 
 * [SD images](http://www.armbian.com/download/)
