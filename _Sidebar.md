@@ -1,3 +1,5 @@
 **Project Information**
-**Getting started*
+
+**Getting started**
+
 **Developers**
