@@ -13,7 +13,7 @@
 	* [[Network configuration|fine-tuning#how-to-change-network-configuration]]
 * [[Advanced features]]
 	* [[Troubleshooting|advanced-features#how-to-troubleshoot]]
-	* [[Build a wireless driver?|advanced-features#how-to-build-a-wireless-driver]]
+	* [[Driver building|advanced-features#how-to-build-a-wireless-driver]]
 	* [[Run Docker|advanced-features#how-to-run-docker]]
 	* [[Set wireless AP|advanced-features#how-to-set-wireless-access-point]]	 
 
