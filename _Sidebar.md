@@ -1,4 +1,4 @@
-![Logo](http://www.armbian.com/wp-content/uploads/2015/09/logo_v4.png)
+![Logo](http://forum.armbian.com/public/style_images/master/logo_facebook.png)
 
 **Project Information**
 
