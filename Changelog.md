@@ -1,5 +1,3 @@
-# Release history
-
 **v5.15 / not released yet**
 
 - Added [improved camera driver](https://github.com/avafinger/gc2035) for Xunlong's cheap 2MP GC2035 camera
