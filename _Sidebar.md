@@ -3,6 +3,7 @@
 **Essentials**
 
 * [[Home]]
+* [[Release history]]
 * [[Getting started]]
 	* [[What to download?|getting-started#what-to-download]]
 	* [[Making SD card|getting-started#how-to-prepare-sd-card]] 
