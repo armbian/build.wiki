@@ -17,7 +17,7 @@
 	* [[Run Docker|advanced-features#how-to-run-docker]]
 	* [[Set wireless AP|advanced-features#how-to-set-wireless-access-point]]	 
 
-**Board special**
+Board special
 
 * Allwinner
 	* [[Hardware configuration|allwinner-hardware-conf]]
