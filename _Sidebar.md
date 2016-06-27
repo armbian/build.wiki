@@ -27,6 +27,7 @@
 * [[Contribute]]
 * [[What do I need?|build-preparation]]
 * [[Build options|build-options]]
+	* [[FEL boot|fel-boot]]
 * [[User configurations|user-configurations]]
 * [[Build process|build-process]]
 
