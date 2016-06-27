@@ -1,9 +1,8 @@
 ![Logo](http://forum.armbian.com/public/style_images/master/logo_facebook.png)
 
-**Essentials**
+**End users**
 
 * [[Home]]
-* [[Changelog]]
 * [[Getting started]]
 	* [[What to download?|getting-started#what-to-download]]
 	* [[Making SD card|getting-started#how-to-prepare-sd-card]] 
@@ -26,7 +25,6 @@
 
 **Developers**
 
-* [[Contribute]]
 * [[What do I need?|build-preparation]]
 * [[Build options|build-options]]
 	* [[FEL boot|fel-boot]]
@@ -36,8 +34,10 @@
 **Download**
 
 * [SD images](http://www.armbian.com/download/)
+* [[Changelog]]
 
-**About**
+**General**
 
-* [Support](http://forum.armbian.com)
+* [[Contribute|Contribute]]
+* [Community](http://forum.armbian.com)
 * [Contact](http://www.armbian.com/contact/)
