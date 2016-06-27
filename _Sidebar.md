@@ -17,13 +17,13 @@
 	* [[Run Docker|advanced-features#how-to-run-docker]]
 	* [[Set wireless AP|advanced-features#how-to-set-wireless-access-point]]	 
 
-Board special
+**Board special**
 
 * Allwinner
 	* [[Hardware configuration|allwinner-hardware-conf]]
 	* [[H3|h3]]
 
-**Developers**
+# **Developers** #
 
 * [[What do I need?|build-preparation]]
 * [[Build options|build-options]]
@@ -31,12 +31,12 @@ Board special
 * [[User configurations|user-configurations]]
 * [[Build process|build-process]]
 
-**Download**
+# Download #
 
 * [SD images](http://www.armbian.com/download/)
 * [[Changelog]]
 
-**General**
+# General #
 
 * [[Contribute|Contribute]]
 * [Community](http://forum.armbian.com)
