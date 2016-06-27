@@ -7,3 +7,4 @@ Welcome to the Armbian wiki!
 - vibrant community 
 
 
+![CLI](http://www.armbian.com/wp-content/uploads/2016/02/login_prompt.png)
