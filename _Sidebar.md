@@ -20,7 +20,9 @@
 
 **Board special**
 
-* [[Allwinner H3|h3]]
+* Allwinner
+	* [[H3|h3]]
+	* [[Hardware configuration|allwinner-hardware-conf]]
 
 **Developers**
 
