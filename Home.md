@@ -1,4 +1,4 @@
-![](http://www.armbian.com/wp-content/uploads/2015/09/logo_v4.png)
+![](http://www.armbian.com/wp-content/uploads/2016/06/logo_middle.png)
 
 linux for ARM development boards
 
