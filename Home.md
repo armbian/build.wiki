@@ -8,7 +8,7 @@ linux for ARM development boards
 - It has powerfull build and software development tools,
 - A vibrant community. 
 
-# Which chipsets are supported?
+# Which chips are supported?
 
 - Allwinner A10, A20, A31, H3
 - Amlogic S805
