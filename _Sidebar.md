@@ -21,8 +21,8 @@
 **Board special**
 
 * Allwinner
-	* [[H3|h3]]
 	* [[Hardware configuration|allwinner-hardware-conf]]
+	* [[H3|h3]]
 
 **Developers**
 
