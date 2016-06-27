@@ -1,6 +1,6 @@
 ![Logo](http://forum.armbian.com/public/style_images/master/logo_facebook.png)
 
-# **End users** #
+# End users #
 
 * [[Home]]
 * [[Getting started]]
@@ -23,7 +23,7 @@
 	* [[Hardware configuration|allwinner-hardware-conf]]
 	* [[H3|h3]]
 
-# **Developers** #
+# Developers #
 
 * [[What do I need?|build-preparation]]
 * [[Build options|build-options]]
