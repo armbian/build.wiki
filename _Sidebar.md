@@ -1,6 +1,6 @@
 ![Logo](http://forum.armbian.com/public/style_images/master/logo_facebook.png)
 
-**End users**
+# **End users** #
 
 * [[Home]]
 * [[Getting started]]
