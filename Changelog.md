@@ -1,4 +1,4 @@
-**v5.15 / 1.7.2016 **
+**v5.15 / 1.7.2016**
 
 - Added [improved camera driver](https://github.com/avafinger/gc2035) for Xunlong's cheap 2MP GC2035 camera
 - Improved throttling/DRAM settings for the new 3 overheating H3 devices (BPi M2+, NanoPi M1, Beelink X2)
